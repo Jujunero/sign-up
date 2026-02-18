@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="signup" href="signup.html">
+    <link rel="sign" href="signup.html">
+</head>
+<body>
+    <h1>LOG IN</h1>
+    <div id="box">
+    <section class="input-section">
+        <p id="six">Username:</p>
+        <input id="username-input" type="text" name="username" required>
+        <div id="username-error" class="error-msg"></div>
+    </section>
+    <section class="input-section">
+        <p id="six">Password:</p>
+        <input id="password-input" type="password" name="password" required>
+        <div id="password-error" class="error-msg"></div>
+    </section>
+        <button  id="submit" onclick="log()">Log In</button>
+    <p id="six">Don't have an account? <a href="signup.html">Sign Up</a></p>
+    <p id="six">Forgot your password? <a href="#">Reset Password</a></p>
+    </div>
+        <script src="index.js"></script>
+</body>
+</html>
